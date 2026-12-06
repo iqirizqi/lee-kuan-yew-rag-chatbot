@@ -1,0 +1,83 @@
+[
+    {
+        "doc_id": "LKY001",
+        "title": "Speak Mandarin Campaign",
+        "year": 1984,
+        "source_type": "Speech",
+        "topic": "Education and Language",
+        "source_url": "https://speech.ginc.org/speech/lee-kuan-yew-speech-at-the-opening-of-the-speak-mandarin-campaign-on-1984-09-21/",
+        "text": "Lee Kuan Yew argued that bilingual education was important for Singapore. English served practical communication needs, while mother-tongue education maintained cultural identity. He supported replacing Chinese dialects with Mandarin to reduce the language-learning burden on children."
+    },
+    {
+        "doc_id": "LKY002",
+        "title": "National Press Club Address",
+        "year": 1994,
+        "source_type": "Speech",
+        "topic": "International Relations",
+        "source_url": "https://speech.ginc.org/speech/lee-kuan-yew-speech-at-the-luncheon-hosted-by-national-press-club-on-1994-04-20/",
+        "text": "Lee emphasized the importance of Australia's understanding of Asian societies and cultures. Meaningful engagement with Asian countries required specific knowledge rather than superficial familiarity. Businesspeople, policymakers, academics and journalists needed a deeper understanding of the countries with which they interacted."
+    },
+    {
+        "doc_id": "LKY003",
+        "title": "Culture Is Destiny: A Conversation with Lee Kuan Yew",
+        "year": 1994,
+        "source_type": "Interview Summary",
+        "topic": "Culture and Modernization",
+        "source_url": "https://seasia.yale.edu/response-culture-destiny-conversation-lee-kuan-yew",
+        "text": "In his interview with Fareed Zakaria, Lee discussed relationships between culture, modernization and society. He argued that Asian countries could learn from Western experience and pursue modernization without necessarily abandoning their own cultural traditions. His perspective emphasized the influence of historical and social conditions on development."
+    },
+    {
+        "doc_id": "LKY004",
+        "title": "Address to the Singapore Press Club",
+        "year": 1996,
+        "source_type": "Speech Summary",
+        "topic": "Independence and National Survival",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/069-1996-06-07_lky.pdf",
+        "text": "Lee described Singapore's unexpected independence in 1965 as a period of considerable vulnerability. Singapore faced unfavorable geopolitical, demographic and economic conditions. Its survival as an independent country was far from assured. This historical perspective provides context for understanding the importance of national survival in his political thinking."
+    },
+    {
+        "doc_id": "LKY005",
+        "title": "From Third World to First",
+        "year": 2000,
+        "source_type": "Memoir Bibliographic Summary",
+        "topic": "Economic Development and History",
+        "source_url": "https://books.google.com/books/about/From_Third_World_to_First.html?id=-Wqq6MFcQrcC",
+        "text": "Lee Kuan Yew's second volume of memoirs recounts Singapore's development following independence in 1965. The book examines the transformation of a vulnerable city-state into a developed economy and discusses Singapore's place within Asia. This entry summarizes the publicly available book description, not the complete memoir."
+    },
+    {
+        "doc_id": "LKY006",
+        "title": "World Ethics and Integrity Forum",
+        "year": 2005,
+        "source_type": "Speech",
+        "topic": "Leadership and Anti-Corruption",
+        "source_url": "https://www.cpib.gov.sg/press-room/address-minister-mentor-lee-kuan-yew-asian-strategy-and-leadership-institutes/",
+        "text": "Lee Kuan Yew emphasized the political determination required to combat corruption. Effective leadership must be willing to confront misconduct even when it involves powerful political figures or creates difficulties within the governing organization. He maintained that Singapore needed to continue fighting corruption despite political obstacles."
+    },
+    {
+        "doc_id": "LKY007",
+        "title": "The Grand Master's Insights on China and the United States",
+        "year": 2013,
+        "source_type": "Interview Collection Summary",
+        "topic": "Geopolitics",
+        "source_url": "https://www.belfercenter.org/publication/be-wary-rising-china-says-lee-kuan-yew",
+        "text": "Lee Kuan Yew expressed concern about the strategic implications of China's rise while retaining confidence in the United States' ability to recover economically and strategically. His discussions of international affairs considered the changing balance of influence between major powers. These views were documented in interviews collected before his death."
+    },
+    {
+        "doc_id": "LKY008",
+        "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+        "year": 2015,
+        "source_type": "Secondary Historical Account",
+        "topic": "Integrity and Leadership Development",
+        "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+        "text": "According to S Dhanabalan, Lee Kuan Yew placed great importance on honesty and integrity in government. He expected ethical conduct from political colleagues, public officials and family members. Dhanabalan also described how Lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. This is a colleague's retrospective account rather than Lee's own speech."
+    },
+    {
+        "doc_id": "LKY009",
+        "title": "In His Own Words: English for Trade",
+        "year": 2004,
+        "source_type": "Speech Summary",
+        "topic": "Education and Cultural Identity",
+        "source_url": "https://www.straitstimes.com/singapore/in-his-own-words-english-for-trade-mother-tongue-to-preserve-identity",
+        "text": "Lee discussed English as a language for economic participation and mother tongues as a means of maintaining identity. The speech supported changes toward a more flexible Chinese-language curriculum."
+    }
+]

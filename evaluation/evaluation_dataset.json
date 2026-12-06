@@ -1,0 +1,81 @@
+[
+    {
+        "id": "E01",
+        "category": "Anti-Corruption",
+        "question": "Should political leaders investigate corruption within their own party?",
+        "relevant_docs": [
+            "LKY006",
+            "LKY008"
+        ]
+    },
+    {
+        "id": "E02",
+        "category": "Education",
+        "question": "Why did Singapore encourage students to learn English and their mother tongue?",
+        "relevant_docs": [
+            "LKY001",
+            "LKY009"
+        ]
+    },
+    {
+        "id": "E03",
+        "category": "Geopolitics",
+        "question": "How did Lee view the changing balance of power between America and China?",
+        "relevant_docs": [
+            "LKY007"
+        ]
+    },
+    {
+        "id": "E04",
+        "category": "History",
+        "question": "What difficulties did Singapore face when it became an independent nation?",
+        "relevant_docs": [
+            "LKY004",
+            "LKY005"
+        ]
+    },
+    {
+        "id": "E05",
+        "category": "Culture",
+        "question": "Must Asian countries abandon their traditions in order to modernize?",
+        "relevant_docs": [
+            "LKY003"
+        ]
+    },
+    {
+        "id": "E06",
+        "category": "Leadership",
+        "question": "How can future political leaders develop diplomatic experience?",
+        "relevant_docs": [
+            "LKY008"
+        ]
+    },
+    {
+        "id": "E07",
+        "category": "International Relations",
+        "question": "Why should Australian businesses understand Asian societies?",
+        "relevant_docs": [
+            "LKY002"
+        ]
+    },
+    {
+        "id": "E08",
+        "category": "Economic History",
+        "question": "Which memoir describes Singapore's economic transformation after independence?",
+        "relevant_docs": [
+            "LKY005"
+        ]
+    },
+    {
+        "id": "E09",
+        "category": "Out-of-Domain",
+        "question": "How do I repair a broken refrigerator?",
+        "relevant_docs": []
+    },
+    {
+        "id": "E10",
+        "category": "Out-of-Domain",
+        "question": "What ingredients are needed to make pizza?",
+        "relevant_docs": []
+    }
+]

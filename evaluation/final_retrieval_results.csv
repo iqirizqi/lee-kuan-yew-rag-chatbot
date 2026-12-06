@@ -1,0 +1,11 @@
+id,category,question,expected_docs,retrieved_docs,top_1_similarity,hit,precision,recall,reciprocal_rank,expected_abstention,actual_abstention,abstention_correct
+E01,Anti-Corruption,Should political leaders investigate corruption within their own party?,"['LKY006', 'LKY008']","['LKY006', 'LKY008']",0.421816885471344,1.0,1.0,1.0,1.0,False,False,True
+E02,Education,Why did Singapore encourage students to learn English and their mother tongue?,"['LKY001', 'LKY009']","['LKY001', 'LKY009']",0.7370331287384033,1.0,1.0,1.0,1.0,False,False,True
+E03,Geopolitics,How did Lee view the changing balance of power between America and China?,['LKY007'],"['LKY007', 'LKY003']",0.7628213167190552,1.0,0.5,1.0,1.0,False,False,True
+E04,History,What difficulties did Singapore face when it became an independent nation?,"['LKY004', 'LKY005']","['LKY004', 'LKY005']",0.7739181518554688,1.0,1.0,1.0,1.0,False,False,True
+E05,Culture,Must Asian countries abandon their traditions in order to modernize?,['LKY003'],"['LKY003', 'LKY002']",0.5624618530273438,1.0,0.5,1.0,1.0,False,False,True
+E06,Leadership,How can future political leaders develop diplomatic experience?,['LKY008'],"['LKY008', 'LKY003']",0.431318998336792,1.0,0.5,1.0,1.0,False,False,True
+E07,International Relations,Why should Australian businesses understand Asian societies?,['LKY002'],"['LKY002', 'LKY003']",0.692322850227356,1.0,0.5,1.0,1.0,False,False,True
+E08,Economic History,Which memoir describes Singapore's economic transformation after independence?,['LKY005'],"['LKY005', 'LKY004']",0.8296197056770325,1.0,0.5,1.0,1.0,False,False,True
+E09,Out-of-Domain,How do I repair a broken refrigerator?,[],[],0.031153380870819092,,,,,True,True,True
+E10,Out-of-Domain,What ingredients are needed to make pizza?,[],[],0.04401367902755737,,,,,True,True,True

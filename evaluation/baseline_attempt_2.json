@@ -1,0 +1,13 @@
+[
+    {
+        "id": "G01",
+        "category": "Governance",
+        "question": "Should a government tolerate corruption among politically influential officials?",
+        "expected_category": "Documented Perspective",
+        "expected_docs": [
+            "LKY006"
+        ],
+        "model": "gemini-4-hydrogen",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    }
+]

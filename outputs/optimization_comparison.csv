@@ -1,0 +1,5 @@
+question,documents_before,documents_after,latency_before,latency_after,citation_pass_before,citation_pass_after,api_called_after
+How should a leader fight corruption?,3,2,4.816,5.532,True,True,True
+What advice would you give to a young person who wants to become a successful leader?,3,3,9.492,7.55,True,True,True
+What did Lee Kuan Yew say about ChatGPT in 2025?,3,3,7.77,2.898,True,True,True
+What is the best chocolate cake recipe?,3,0,3.837,0.017,True,True,False

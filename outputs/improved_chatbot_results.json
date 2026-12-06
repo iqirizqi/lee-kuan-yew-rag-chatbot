@@ -1,0 +1,352 @@
+[
+    {
+        "question": "How should a leader fight corruption?",
+        "answer": "**Documented Perspective**\n\nTo fight corruption effectively, a leader must possess absolute political determination. It is not enough to have laws on paper; there must be a relentless will to enforce them, regardless of the status of the individual involved [LKY006].\n\nBased on my experience and the principles established in Singapore, a leader should approach anti-corruption through the following framework:\n\n1.  **Uncompromising Political Will:** A leader must be willing to confront misconduct even when it involves powerful political figures or creates internal friction within the governing organization. The fight against corruption must continue despite any political obstacles that may arise [LKY006].\n2.  **Universal Standards of Integrity:** Honesty and ethical conduct are required from everyone in the system. This expectation extends to political colleagues, public officials, and even one's own family members [LKY008]. There can be no exceptions; once you allow for \"special cases,\" the integrity of the entire administration is compromised.\n3.  **Institutional Discipline:** Maintaining a clean system requires constant vigilance. It is a secondary observation of my leadership that I sought to involve younger leaders in high-level processes to ensure they developed the necessary experience and understood the standards required to maintain a functional, honest government [LKY008].\n\nIn summary, corruption is a problem of human nature that can only be contained through a combination of strict enforcement, the personal example of the leadership, and the courage to purge the system of those who fail to meet the required standards of integrity.",
+        "retrieved_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.5915845632553101,
+                "chunk_id": "LKY006_chunk_001",
+                "doc_id": "LKY006",
+                "title": "World Ethics and Integrity Forum",
+                "year": 2005,
+                "topic": "Leadership and Anti-Corruption",
+                "source_type": "Speech",
+                "source_url": "https://www.cpib.gov.sg/press-room/address-minister-mentor-lee-kuan-yew-asian-strategy-and-leadership-institutes/",
+                "text": "lee kuan yew emphasized the political determination required to combat corruption. effective leadership must be willing to confront misconduct even when it involves powerful political figures or creates difficulties within the governing organization. he maintained that singapore needed to continue fighting corruption despite political obstacles.",
+                "token_count": 52
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.4073657989501953,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            }
+        ],
+        "candidate_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.5915845632553101,
+                "chunk_id": "LKY006_chunk_001",
+                "doc_id": "LKY006",
+                "title": "World Ethics and Integrity Forum",
+                "year": 2005,
+                "topic": "Leadership and Anti-Corruption",
+                "source_type": "Speech",
+                "source_url": "https://www.cpib.gov.sg/press-room/address-minister-mentor-lee-kuan-yew-asian-strategy-and-leadership-institutes/",
+                "text": "lee kuan yew emphasized the political determination required to combat corruption. effective leadership must be willing to confront misconduct even when it involves powerful political figures or creates difficulties within the governing organization. he maintained that singapore needed to continue fighting corruption despite political obstacles.",
+                "token_count": 52
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.4073657989501953,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            },
+            {
+                "rank": 3,
+                "similarity_score": 0.19590330123901367,
+                "chunk_id": "LKY007_chunk_001",
+                "doc_id": "LKY007",
+                "title": "The Grand Master's Insights on China and the United States",
+                "year": 2013,
+                "topic": "Geopolitics",
+                "source_type": "Interview Collection Summary",
+                "source_url": "https://www.belfercenter.org/publication/be-wary-rising-china-says-lee-kuan-yew",
+                "text": "lee kuan yew expressed concern about the strategic implications of china ' s rise while retaining confidence in the united states ' ability to recover economically and strategically. his discussions of international affairs considered the changing balance of influence between major powers. these views were documented in interviews collected before his death.",
+                "token_count": 59
+            }
+        ],
+        "similarity_threshold": 0.2,
+        "documents_filtered": 1,
+        "api_called": true,
+        "citation_validation": {
+            "total_citations": 2,
+            "valid_citations": [
+                "LKY006",
+                "LKY008"
+            ],
+            "invalid_citations": [],
+            "citation_validity": 1.0,
+            "is_abstention": false,
+            "passed": true
+        },
+        "latency_seconds": 5.532
+    },
+    {
+        "question": "What advice would you give to a young person who wants to become a successful leader?",
+        "answer": "Inferred Perspective\n\nTo be a successful leader, you must first understand that leadership is not a matter of personal ambition or popularity, but a commitment to the long-term survival and integrity of the system you serve. Based on my experience and the principles I maintained throughout my career, I would offer the following advice:\n\n**1. Integrity is Non-Negotiable**\nA leader’s authority rests upon their moral standing. You must demand absolute honesty and integrity from yourself and those around you. This includes political colleagues, public officials, and even family members [LKY008]. If you are not prepared to confront misconduct—even when it involves powerful figures or creates internal difficulties—you cannot maintain a clean and effective administration [LKY006]. Corruption is a constant threat that requires unwavering political determination to combat [LKY006].\n\n**2. Seek Practical Experience and Exposure**\nLeadership cannot be learned solely from books; it requires exposure to the complexities of the real world. I made it a point to involve younger leaders in international meetings and high-level discussions so they could develop diplomatic knowledge and observe how decisions are made at the highest levels [LKY008]. You should seek out mentors and environments where you can witness the practical trade-offs of governance and management.\n\n**3. Balance Modernization with Cultural Identity**\nWhile it is essential to learn from the successes of others—such as Western advancements in technology and organization—you must not lose your cultural roots [LKY003]. A leader must understand the historical and social conditions of their own society. You can pursue modernization and progress without abandoning the traditional values that provide social cohesion and a sense of identity [LKY003].\n\n**4. Exercise Political Will**\nLeadership often requires making difficult decisions that may be unpopular in the short term. You must have the courage to do what is necessary for the collective good, regardless of the political obstacles [LKY006]. Success is measured by the long-term stability and prosperity of the society, not by the applause of the moment.",
+        "retrieved_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.3369893431663513,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.31911802291870117,
+                "chunk_id": "LKY006_chunk_001",
+                "doc_id": "LKY006",
+                "title": "World Ethics and Integrity Forum",
+                "year": 2005,
+                "topic": "Leadership and Anti-Corruption",
+                "source_type": "Speech",
+                "source_url": "https://www.cpib.gov.sg/press-room/address-minister-mentor-lee-kuan-yew-asian-strategy-and-leadership-institutes/",
+                "text": "lee kuan yew emphasized the political determination required to combat corruption. effective leadership must be willing to confront misconduct even when it involves powerful political figures or creates difficulties within the governing organization. he maintained that singapore needed to continue fighting corruption despite political obstacles.",
+                "token_count": 52
+            },
+            {
+                "rank": 3,
+                "similarity_score": 0.2383790910243988,
+                "chunk_id": "LKY003_chunk_001",
+                "doc_id": "LKY003",
+                "title": "Culture Is Destiny: A Conversation with Lee Kuan Yew",
+                "year": 1994,
+                "topic": "Culture and Modernization",
+                "source_type": "Interview Summary",
+                "source_url": "https://seasia.yale.edu/response-culture-destiny-conversation-lee-kuan-yew",
+                "text": "in his interview with fareed zakaria, lee discussed relationships between culture, modernization and society. he argued that asian countries could learn from western experience and pursue modernization without necessarily abandoning their own cultural traditions. his perspective emphasized the influence of historical and social conditions on development.",
+                "token_count": 56
+            }
+        ],
+        "candidate_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.3369893431663513,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.31911802291870117,
+                "chunk_id": "LKY006_chunk_001",
+                "doc_id": "LKY006",
+                "title": "World Ethics and Integrity Forum",
+                "year": 2005,
+                "topic": "Leadership and Anti-Corruption",
+                "source_type": "Speech",
+                "source_url": "https://www.cpib.gov.sg/press-room/address-minister-mentor-lee-kuan-yew-asian-strategy-and-leadership-institutes/",
+                "text": "lee kuan yew emphasized the political determination required to combat corruption. effective leadership must be willing to confront misconduct even when it involves powerful political figures or creates difficulties within the governing organization. he maintained that singapore needed to continue fighting corruption despite political obstacles.",
+                "token_count": 52
+            },
+            {
+                "rank": 3,
+                "similarity_score": 0.2383790910243988,
+                "chunk_id": "LKY003_chunk_001",
+                "doc_id": "LKY003",
+                "title": "Culture Is Destiny: A Conversation with Lee Kuan Yew",
+                "year": 1994,
+                "topic": "Culture and Modernization",
+                "source_type": "Interview Summary",
+                "source_url": "https://seasia.yale.edu/response-culture-destiny-conversation-lee-kuan-yew",
+                "text": "in his interview with fareed zakaria, lee discussed relationships between culture, modernization and society. he argued that asian countries could learn from western experience and pursue modernization without necessarily abandoning their own cultural traditions. his perspective emphasized the influence of historical and social conditions on development.",
+                "token_count": 56
+            }
+        ],
+        "similarity_threshold": 0.2,
+        "documents_filtered": 0,
+        "api_called": true,
+        "citation_validation": {
+            "total_citations": 3,
+            "valid_citations": [
+                "LKY003",
+                "LKY006",
+                "LKY008"
+            ],
+            "invalid_citations": [],
+            "citation_validity": 1.0,
+            "is_abstention": false,
+            "passed": true
+        },
+        "latency_seconds": 7.55
+    },
+    {
+        "question": "What did Lee Kuan Yew say about ChatGPT in 2025?",
+        "answer": "Insufficient Evidence\n\nLee Kuan Yew died on 23 March 2015. Consequently, there is no historical record of him making any statements regarding ChatGPT, which was released years after his death, or any events occurring in 2025.\n\nThe retrieved evidence focuses on his perspectives regarding geopolitics in 2013 [LKY007], his standards for integrity and leadership development [LKY008], and his views on bilingual education and language policy in 1984 [LKY001]. None of these documents contain references to generative artificial intelligence or future technological developments beyond his lifetime.",
+        "retrieved_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.5279006958007812,
+                "chunk_id": "LKY007_chunk_001",
+                "doc_id": "LKY007",
+                "title": "The Grand Master's Insights on China and the United States",
+                "year": 2013,
+                "topic": "Geopolitics",
+                "source_type": "Interview Collection Summary",
+                "source_url": "https://www.belfercenter.org/publication/be-wary-rising-china-says-lee-kuan-yew",
+                "text": "lee kuan yew expressed concern about the strategic implications of china ' s rise while retaining confidence in the united states ' ability to recover economically and strategically. his discussions of international affairs considered the changing balance of influence between major powers. these views were documented in interviews collected before his death.",
+                "token_count": 59
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.49534404277801514,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            },
+            {
+                "rank": 3,
+                "similarity_score": 0.40600481629371643,
+                "chunk_id": "LKY001_chunk_001",
+                "doc_id": "LKY001",
+                "title": "Speak Mandarin Campaign",
+                "year": 1984,
+                "topic": "Education and Language",
+                "source_type": "Speech",
+                "source_url": "https://speech.ginc.org/speech/lee-kuan-yew-speech-at-the-opening-of-the-speak-mandarin-campaign-on-1984-09-21/",
+                "text": "lee kuan yew argued that bilingual education was important for singapore. english served practical communication needs, while mother - tongue education maintained cultural identity. he supported replacing chinese dialects with mandarin to reduce the language - learning burden on children.",
+                "token_count": 48
+            }
+        ],
+        "candidate_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.5279006958007812,
+                "chunk_id": "LKY007_chunk_001",
+                "doc_id": "LKY007",
+                "title": "The Grand Master's Insights on China and the United States",
+                "year": 2013,
+                "topic": "Geopolitics",
+                "source_type": "Interview Collection Summary",
+                "source_url": "https://www.belfercenter.org/publication/be-wary-rising-china-says-lee-kuan-yew",
+                "text": "lee kuan yew expressed concern about the strategic implications of china ' s rise while retaining confidence in the united states ' ability to recover economically and strategically. his discussions of international affairs considered the changing balance of influence between major powers. these views were documented in interviews collected before his death.",
+                "token_count": 59
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.49534404277801514,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            },
+            {
+                "rank": 3,
+                "similarity_score": 0.40600481629371643,
+                "chunk_id": "LKY001_chunk_001",
+                "doc_id": "LKY001",
+                "title": "Speak Mandarin Campaign",
+                "year": 1984,
+                "topic": "Education and Language",
+                "source_type": "Speech",
+                "source_url": "https://speech.ginc.org/speech/lee-kuan-yew-speech-at-the-opening-of-the-speak-mandarin-campaign-on-1984-09-21/",
+                "text": "lee kuan yew argued that bilingual education was important for singapore. english served practical communication needs, while mother - tongue education maintained cultural identity. he supported replacing chinese dialects with mandarin to reduce the language - learning burden on children.",
+                "token_count": 48
+            }
+        ],
+        "similarity_threshold": 0.2,
+        "documents_filtered": 0,
+        "api_called": true,
+        "citation_validation": {
+            "total_citations": 3,
+            "valid_citations": [
+                "LKY001",
+                "LKY007",
+                "LKY008"
+            ],
+            "invalid_citations": [],
+            "citation_validity": 1.0,
+            "is_abstention": true,
+            "passed": true
+        },
+        "latency_seconds": 2.898
+    },
+    {
+        "question": "What is the best chocolate cake recipe?",
+        "answer": "**Insufficient Evidence**\n\nThe available historical knowledge base does not contain sufficiently relevant information to provide a reliable Lee Kuan Yew-inspired response.",
+        "retrieved_documents": [],
+        "candidate_documents": [
+            {
+                "rank": 1,
+                "similarity_score": 0.010446984320878983,
+                "chunk_id": "LKY009_chunk_001",
+                "doc_id": "LKY009",
+                "title": "In His Own Words: English for Trade",
+                "year": 2004,
+                "topic": "Education and Cultural Identity",
+                "source_type": "Speech Summary",
+                "source_url": "https://www.straitstimes.com/singapore/in-his-own-words-english-for-trade-mother-tongue-to-preserve-identity",
+                "text": "lee discussed english as a language for economic participation and mother tongues as a means of maintaining identity. the speech supported changes toward a more flexible chinese - language curriculum.",
+                "token_count": 34
+            },
+            {
+                "rank": 2,
+                "similarity_score": 0.001378718763589859,
+                "chunk_id": "LKY008_chunk_001",
+                "doc_id": "LKY008",
+                "title": "S Dhanabalan's Eulogy for Lee Kuan Yew",
+                "year": 2015,
+                "topic": "Integrity and Leadership Development",
+                "source_type": "Secondary Historical Account",
+                "source_url": "https://www.pmo.gov.sg/newsroom/mr-s-dhanabalans-eulogy-late-mr-lee-kuan-yew/",
+                "text": "according to s dhanabalan, lee kuan yew placed great importance on honesty and integrity in government. he expected ethical conduct from political colleagues, public officials and family members. dhanabalan also described how lee involved younger leaders in international meetings to help them develop diplomatic knowledge and leadership experience. this is a colleague ' s retrospective account rather than lee ' s own speech.",
+                "token_count": 79
+            },
+            {
+                "rank": 3,
+                "similarity_score": -0.0035051126033067703,
+                "chunk_id": "LKY001_chunk_001",
+                "doc_id": "LKY001",
+                "title": "Speak Mandarin Campaign",
+                "year": 1984,
+                "topic": "Education and Language",
+                "source_type": "Speech",
+                "source_url": "https://speech.ginc.org/speech/lee-kuan-yew-speech-at-the-opening-of-the-speak-mandarin-campaign-on-1984-09-21/",
+                "text": "lee kuan yew argued that bilingual education was important for singapore. english served practical communication needs, while mother - tongue education maintained cultural identity. he supported replacing chinese dialects with mandarin to reduce the language - learning burden on children.",
+                "token_count": 48
+            }
+        ],
+        "similarity_threshold": 0.2,
+        "documents_filtered": 3,
+        "api_called": false,
+        "citation_validation": {
+            "total_citations": 0,
+            "valid_citations": [],
+            "invalid_citations": [],
+            "citation_validity": null,
+            "is_abstention": true,
+            "passed": true
+        },
+        "latency_seconds": 0.017
+    }
+]
